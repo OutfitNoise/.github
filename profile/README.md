@@ -30,7 +30,7 @@ OUTFITNOISE is a private web app for your clothes. It runs on your own server, k
 
 The pictures show the real app with a drawn demo wardrobe. The answers of the AI in them come from a test provider.
 
-**Status:** the app is in use and gets regular versions. The repository of the app is not public yet. It is licensed as source available under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/): noncommercial use is free, commercial use needs a separate licence from [panic-Patrick](https://github.com/panic-Patrick).
+**Status:** the app is in use and gets regular versions. The repository of the app is not public yet. The app is open source under the [GNU Affero General Public License, version 3](https://www.gnu.org/licenses/agpl-3.0.html). Copyright 2026 [panic-Patrick](https://github.com/panic-Patrick).
 
 ---
 
@@ -45,4 +45,4 @@ OUTFITNOISE ist eine private Web-App für deine Kleidung. Sie läuft auf deinem 
 - **Deine KI oder keine:** Du wählst den Anbieter und nutzt deinen eigenen Schlüssel oder ein Modell in deinem Netz. Schrank, Planung und einfache Vorschläge gehen auch ohne KI
 - **Deine Daten:** Fotos und Stilprofil bleiben in deiner eigenen Datenbank. Es gibt keine Werbung und kein Tracking. Ein KI-Anbieter bekommt nur, was eine Funktion braucht, und erst, wenn du ihn einrichtest
 
-**Stand:** Die App ist im Einsatz und bekommt regelmäßig neue Versionen. Das Repository der App ist noch nicht öffentlich. Es gilt die [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/): Nichtkommerzielle Nutzung ist kostenlos, für kommerzielle Nutzung brauchst du eine eigene Lizenz von [panic-Patrick](https://github.com/panic-Patrick).
+**Stand:** Die App ist im Einsatz und bekommt regelmäßig neue Versionen. Das Repository der App ist noch nicht öffentlich. Die App ist Open Source unter der [GNU Affero General Public License, Version 3](https://www.gnu.org/licenses/agpl-3.0.html). Copyright 2026 [panic-Patrick](https://github.com/panic-Patrick).
