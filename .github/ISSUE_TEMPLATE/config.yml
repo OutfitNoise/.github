@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problem with the app
+    url: https://github.com/OutfitNoise/OUTFITNOISE/issues/new/choose
+    about: Errors and wishes for the OUTFITNOISE app belong in the app repository.
+  - name: Question
+    url: https://github.com/OutfitNoise/OUTFITNOISE/discussions/categories/q-a
+    about: Ask in the discussions. English or German, both are fine.
+  - name: Report a security problem
+    url: https://github.com/OutfitNoise/.github/blob/main/SECURITY.md
+    about: Please do not open a public issue for a vulnerability. This page explains the private way.
