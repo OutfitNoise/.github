@@ -11,7 +11,8 @@ These rules apply to all repositories of [OutfitNoise](https://github.com/Outfit
 | Ask a question | [Discussions, Q&A](https://github.com/OutfitNoise/OUTFITNOISE/discussions/categories/q-a) |
 | Report an error | An issue in the repository that has the error |
 | Suggest something | [Discussions, Ideas](https://github.com/OutfitNoise/OUTFITNOISE/discussions/categories/ideas), or an issue |
-| Improve the documentation or a translation | A pull request |
+| Improve the documentation | A pull request in [outfitnoise-docs](https://github.com/OutfitNoise/outfitnoise-docs), the source of [docs.outfitnoise.app](https://docs.outfitnoise.app) |
+| Correct a translation | A pull request |
 | Report a vulnerability | **Not in public**, see [SECURITY.md](SECURITY.md) |
 
 **Never publish** keys, passwords, your `.env`, setup codes, invitation links, logs with private data or photos of real people and private wardrobes, also not in screenshots.
