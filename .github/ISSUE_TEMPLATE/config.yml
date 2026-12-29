@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Documentation
+    url: https://docs.outfitnoise.app
+    about: Installation, AI providers, backups and troubleshooting, in English and German.
   - name: Problem with the app
     url: https://github.com/OutfitNoise/OUTFITNOISE/issues/new/choose
     about: Errors and wishes for the OUTFITNOISE app belong in the app repository.

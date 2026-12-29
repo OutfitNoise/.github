@@ -16,8 +16,8 @@ const { createWardrobe } = await import(pathToFileURL(path.join(APP, "demo/wardr
 
 const RED = "#ff3b30", BLACK = "#0b0b0b", BONE = "#f2f0eb", TILE = "#d6d3cb";
 const TEXT = {
-  en: { question: ["What do I", "wear today?"], install: "Install" },
-  de: { question: ["Was ziehe ich", "heute an?"], install: "Installieren" },
+  en: { question: ["What do I", "wear today?"], install: "Install", docs: "Documentation" },
+  de: { question: ["Was ziehe ich", "heute an?"], install: "Installieren", docs: "Dokumentation" },
 };
 
 const data = (file: string, type: string) => `data:${type};base64,${readFileSync(path.join(APP, file)).toString("base64")}`;
@@ -66,6 +66,8 @@ for (const [lang, text] of Object.entries(TEXT)) {
   for (const [mode, ground, ink, symbol] of [["dark", BLACK, BONE, RED], ["light", BONE, BLACK, BLACK]]) {
     await draw(`banner-${lang}-${mode}`, `<div class="banner" style="background:${ground};color:${ink}">${logo(25, symbol, ink)}<h1>${text.question.join("<br>")}</h1><div class="rail">${rail}</div></div>`);
   }
+  await draw(`button-docs-${lang}-dark`, `<div class="button" style="background:${BONE};color:${BLACK}">${text.docs}</div>`);
+  await draw(`button-docs-${lang}-light`, `<div class="button" style="background:${BLACK};color:${BONE}">${text.docs}</div>`);
   await draw(`button-install-${lang}`, `<div class="button" style="background:${RED};color:${BLACK}">${text.install}</div>`);
   const shot = (file: string) => data(`docs/assets/screenshots/${lang}/${file}.webp`, "image/webp");
   await draw(`showcase-${lang}`, `<div class="show">

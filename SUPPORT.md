@@ -4,7 +4,7 @@ OUTFITNOISE is maintained by one person in their free time. There is no paid sup
 
 | You need | Where |
 | --- | --- |
-| Help with installation or settings | First the [documentation](https://github.com/OutfitNoise/OUTFITNOISE/blob/main/docs/README.md) and [troubleshooting](https://github.com/OutfitNoise/OUTFITNOISE/blob/main/docs/troubleshooting.md), then [Discussions, Q&A](https://github.com/OutfitNoise/OUTFITNOISE/discussions/categories/q-a) |
+| Help with installation or settings | First the [documentation](https://docs.outfitnoise.app/en) and [troubleshooting](https://docs.outfitnoise.app/en/troubleshooting), then [Discussions, Q&A](https://github.com/OutfitNoise/OUTFITNOISE/discussions/categories/q-a) |
 | An idea or a wish | [Discussions, Ideas](https://github.com/OutfitNoise/OUTFITNOISE/discussions/categories/ideas) |
 | Show your setup or theme | [Discussions, Show and tell](https://github.com/OutfitNoise/OUTFITNOISE/discussions/categories/show-and-tell) |
 | Report an error | An issue in the repository that has the error, for example the [app](https://github.com/OutfitNoise/OUTFITNOISE/issues/new/choose) |
