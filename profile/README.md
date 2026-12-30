@@ -14,7 +14,7 @@ The answer is already in your closet. OUTFITNOISE knows your own clothes, looks 
 
 **Your closet.** One photo adds a piece or a complete outfit. You confirm the details.
 
-**Your outfits.** Looks for today and tomorrow, honest ratings and advice, only with pieces that you own.
+**Your outfits.** Looks for today, tomorrow and the whole week, honest ratings and advice, only with pieces that you own.
 
 **Your data.** No advertising, no tracking. You choose the AI provider, a local model or no AI at all.
 
