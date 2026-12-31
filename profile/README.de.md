@@ -14,7 +14,7 @@ Die Antwort hängt schon in deinem Schrank. OUTFITNOISE kennt deine eigene Kleid
 
 **Dein Schrank.** Ein Foto genügt für ein Teil oder ein ganzes Outfit. Du bestätigst die Angaben.
 
-**Deine Outfits.** Looks für heute, morgen und die ganze Woche, ehrliche Bewertungen und Rat, nur mit Teilen, die du besitzt.
+**Deine Outfits.** Looks für heute, die ganze Woche und deine nächste Reise mit Packliste, ehrliche Bewertungen und Rat, nur mit Teilen, die du besitzt.
 
 **Deine Daten.** Keine Werbung, kein Tracking. Du wählst den KI-Anbieter, ein lokales Modell oder gar keine KI.
 
