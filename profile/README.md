@@ -12,7 +12,7 @@ The answer is already in your closet. OUTFITNOISE knows your own clothes, looks 
 
 ![The app on the desktop with the outfit of the day, and on the phone with the closet and a conversation with Noise AI](https://raw.githubusercontent.com/OutfitNoise/.github/main/profile/assets/showcase-en.webp)
 
-**Your closet.** One photo adds a piece or a complete outfit. You confirm the details.
+**Your closet.** One photo adds a piece or a complete outfit. You confirm the details. The app says when something needs a wash, and sorts the laundry.
 
 **Your outfits.** Looks for today, the whole week, your next trip with a packing list and the wedding in three months, a look from a picture rebuilt with your clothes, honest ratings and advice, only with pieces that you own.
 

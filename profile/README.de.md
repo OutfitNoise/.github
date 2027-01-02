@@ -12,7 +12,7 @@ Die Antwort hängt schon in deinem Schrank. OUTFITNOISE kennt deine eigene Kleid
 
 ![Die App am Computer mit dem Outfit des Tages und auf dem Handy mit dem Kleiderschrank und einem Gespräch mit Noise AI](https://raw.githubusercontent.com/OutfitNoise/.github/main/profile/assets/showcase-de.webp)
 
-**Dein Schrank.** Ein Foto genügt für ein Teil oder ein ganzes Outfit. Du bestätigst die Angaben.
+**Dein Schrank.** Ein Foto genügt für ein Teil oder ein ganzes Outfit. Du bestätigst die Angaben. Die App sagt, wann etwas in die Wäsche sollte, und sortiert sie.
 
 **Deine Outfits.** Looks für heute, die ganze Woche, deine nächste Reise mit Packliste und die Hochzeit in drei Monaten, ein Look von einem Bild, nachgebaut mit deiner Kleidung, ehrliche Bewertungen und Rat, nur mit Teilen, die du besitzt.
 
